@@ -1,0 +1,7 @@
+C:\Users\Korisnik\Desktop\Test iz fizike\Test iz fizike\obj\Debug\Test iz fizike.csprojResolveAssemblyReference.cache
+C:\Users\Korisnik\Desktop\Test iz fizike\Test iz fizike\obj\Debug\Test_iz_fizike.MainForm.resources
+C:\Users\Korisnik\Desktop\Test iz fizike\Test iz fizike\obj\Debug\Test iz fizike.csproj.GenerateResource.Cache
+C:\Users\Korisnik\Desktop\Test iz fizike\Test iz fizike\bin\Debug\Test iz fizike.exe
+C:\Users\Korisnik\Desktop\Test iz fizike\Test iz fizike\bin\Debug\Test iz fizike.pdb
+C:\Users\Korisnik\Desktop\Test iz fizike\Test iz fizike\obj\Debug\Test iz fizike.exe
+C:\Users\Korisnik\Desktop\Test iz fizike\Test iz fizike\obj\Debug\Test iz fizike.pdb
